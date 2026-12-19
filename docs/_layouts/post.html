@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<div class="shell article-wrap"><article class="article">
+  <a class="back" href="{{ '/notes/' | relative_url }}">← All notes</a>
+  <div class="eyebrow article-kicker">{{ page.category | default: 'Update' | escape }} · {{ page.date | date: '%B %-d, %Y' }}</div>
+  <h1>{{ page.title | escape }}</h1>
+  {% if page.description %}<p class="article-lead">{{ page.description | escape }}</p>{% endif %}
+  <div class="prose">{{ content }}</div>
+  <p class="article-bottom"><a href="{{ '/notes/' | relative_url }}">← Back to notes</a></p>
+</article></div>

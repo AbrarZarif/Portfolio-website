@@ -1,0 +1,6 @@
+---
+layout: default
+title: Notes & Milestones
+description: Notes, research writing, and milestones from Abrar Zarif.
+---
+<div class="shell notes-page"><p class="eyebrow">Writing / Archive</p><h1>Notes & milestones<span class="accent">.</span></h1><p class="intro">A growing record of research, learning, and important moments. New posts can be added from GitHub, without changing the site design.</p><div class="notes-list">{% for post in site.posts %}<article class="note"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %-d, %Y' }}</time><div><span class="category">{{ post.category | escape }}</span><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }} ↗</a></h3><p>{{ post.description | escape }}</p></div></article>{% endfor %}</div><p class="back"><a href="{{ '/' | relative_url }}">← Back to portfolio</a></p></div>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% assign p = site.data.profile %}
+  <title>{% if page.title == 'Home' %}{{ p.name }} — Research & Portfolio{% else %}{{ page.title | escape }} — {{ p.name }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <meta name="theme-color" content="#f7f8f5">
+  <meta property="og:title" content="{{ page.title | default: p.name | escape }} — {{ p.name }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:image" content="{{ '/assets/portrait.webp' | absolute_url }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/styles.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="logo" href="{{ '/' | relative_url }}"><span class="logo-mark">AZ</span><strong>{{ p.name }}</strong></a>
+      <nav aria-label="Main navigation"><a href="{{ '/#research' | relative_url }}">Research</a><a href="{{ '/#publications' | relative_url }}">Publications</a><a href="{{ '/#journey' | relative_url }}">Journey</a><a href="{{ '/notes/' | relative_url }}">Notes</a></nav>
+      <a class="nav-contact" href="mailto:{{ p.email }}">Get in touch ↗</a>
+    </div>
+  </header>
+  <main id="main">{{ content }}</main>
+  <footer class="footer"><div class="shell footer-inner"><div><strong>{{ p.name }}</strong><p>Signals · Sensors · Health</p></div><div class="footer-links"><a href="{{ p.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="{{ p.github }}" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="mailto:{{ p.email }}">Email ↗</a></div></div></footer>
+</body>
+</html>

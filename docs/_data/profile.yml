@@ -1,0 +1,66 @@
+name: Abrar Zarif
+role: PhD Student · Intelligent Systems Engineering
+institution: Indiana University Bloomington
+location: Bloomington, Indiana
+email: abrar.zarif.abir@gmail.com
+linkedin: https://www.linkedin.com/in/abrarzarifabir/
+github: https://github.com/AbrarZarif
+researchgate: https://www.researchgate.net/profile/Abrar-Zarif
+tagline: "From signals to insights — at the intersection of engineering and health."
+introduction: "I'm a PhD student in Intelligent Systems Engineering at Indiana University Bloomington. My interests span biomedical sensing, signal processing, nanopores, and intelligent healthcare technologies."
+about:
+  - "I studied Electrical and Electronic Engineering at the University of Dhaka, where I developed a foundation in signal processing and non-contact physiological monitoring. I now work at the intersection of electrical engineering, bioelectronics, and computational methods."
+  - "I am especially interested in how carefully designed sensing systems and thoughtful data analysis can help us measure, understand, and improve human health. This site is a record of my research, publications, projects, and milestones."
+research:
+  - title: Biomedical sensing & nanopores
+    description: Electrical sensing, solid-state nanopores, biosensors, and device-level measurements.
+  - title: Contactless physiological monitoring
+    description: Wi-Fi CSI and Doppler radar approaches to respiration and vital-sign measurements.
+  - title: Signal processing & machine learning
+    description: Time–frequency methods, signal quality, feature extraction, and AI for health data.
+  - title: Wearable and emerging bioelectronics
+    description: Exploring connected sensors, wearable electronics, and ingestible systems.
+education:
+  - degree: PhD in Intelligent Systems Engineering
+    school: Indiana University Bloomington
+    period: Current
+    description: Graduate research spanning biomedical technologies and intelligent systems.
+  - degree: BSc in Electrical and Electronic Engineering
+    school: University of Dhaka
+    period: Completed
+    description: Graduated with First Class honors.
+projects:
+  - title: Wi-Fi CSI & Doppler radar vital-sign monitoring
+    category: Biomedical sensing
+    description: Investigating non-contact respiration and physiological sensing through wireless signals and radar.
+    link: https://github.com/AbrarZarif
+  - title: Heart disease prediction pipeline
+    category: Machine learning
+    description: An end-to-end ML project covering feature engineering, model training, and deployment.
+    link: https://github.com/AbrarZarif
+  - title: AI-based smart recycling bin
+    category: Embedded AI
+    description: An embedded system integrating sensing hardware and machine learning for waste sorting.
+    link: https://github.com/AbrarZarif
+publications:
+  - title: "Affordable Non-Contact Respiration Monitoring Using Wi-Fi CSI and Doppler Radar: A Performance-Cost Trade-Off for Resource-Limited Settings"
+    authors: "Abrar Zarif, Hasin Rayhan, Sourav Kumar Pramanik, Shekh Md Mahmudul Islam"
+    venue: "2025 Asia-Pacific Microwave Conference (APMC), IEEE"
+    year: 2025
+    type: Conference paper
+    url: https://doi.org/10.1109/APMC65046.2025.11377708
+  - title: "Nurse Activity Recognition based on Temporal Frequency Features"
+    authors: "Md. Sohanur Rahman, Hasib Ryan Rahman, Abrar Zarif, Yeasin Arafat Pritom, Md Atiqur Rahman Ahad"
+    venue: "Human Activity and Behavior Analysis: Advances in Computer Vision and Sensors, Vol. 1 — CRC Press / Taylor & Francis"
+    year: 2024
+    type: Book chapter
+    url: https://doi.org/10.1201/9781003371540-21
+skills:
+  - Python
+  - MATLAB
+  - Signal processing
+  - Machine learning
+  - Wi-Fi CSI & radar
+  - Scientific computing
+  - PyTorch / TensorFlow
+  - Docker
