@@ -1,12 +1,12 @@
 ---
 layout: post
 title: "A Semester as a Lecturer at Daffodil International University"
-date: 2026-05-01
-date_label: "Before August 2026"
+date: 2026-01-10
+date_label: "May 2026"
 category: Teaching
-description: "Served as a lecturer at Daffodil International University for one semester before beginning my doctoral studies."
+description: "Served as a Lecturer at the CSE department, Daffodil International University for one semester before beginning my doctoral studies."
 ---
 
-Before beginning my PhD, I served as a lecturer at Daffodil International University in Bangladesh for one semester.
+Before beginning my PhD, I served as a Lecturer at Daffodil International University in Bangladesh.
 
-This marked a transition from being a student to taking on a teaching role, and was an important part of my academic journey between undergraduate and doctoral studies.
+This marked a transition from being a student to taking on a teaching role, and gave me a short but rewarding professional experience. 
