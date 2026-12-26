@@ -6,7 +6,7 @@
   {% assign p = site.data.profile %}
   <title>{% if page.title == 'Home' %}{{ p.name }} — Research & Portfolio{% else %}{{ page.title | escape }} — {{ p.name }}{% endif %}</title>
   <meta name="description" content="{{ page.description | default: site.description | escape }}">
-  <meta name="theme-color" content="#f7f8f5">
+  <meta name="theme-color" content="#0B1628">
   <meta property="og:title" content="{{ page.title | default: p.name | escape }} — {{ p.name }}">
   <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
   <meta property="og:image" content="{{ '/assets/portrait.webp' | absolute_url }}">
