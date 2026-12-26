@@ -1,0 +1,6 @@
+---
+layout: default
+title: News
+description: Academic news, research updates, and milestones from Abrar Zarif.
+---
+<div class="shell notes-page"><p class="eyebrow">Academic updates / Archive</p><h1>News<span class="accent">.</span></h1><p class="intro">A growing record of my academic journey, research, professional experiences, and important milestones.</p><div class="notes-list">{% for post in site.posts %}<article class="note"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{% assign formatted_date = post.date | date: '%b %-d, %Y' %}{{ post.date_label | default: formatted_date | escape }}</time><div><span class="category">{{ post.category | escape }}</span><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }} ↗</a></h3><p>{{ post.description | escape }}</p></div></article>{% endfor %}</div><p class="back"><a href="{{ '/' | relative_url }}">← Back to portfolio</a></p></div>

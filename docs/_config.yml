@@ -3,6 +3,6 @@ description: Research and academic portfolio of Abrar Zarif.
 url: https://abrarzarif.github.io
 baseurl: /Portfolio-website
 markdown: kramdown
-permalink: /notes/:year/:month/:day/:title/
+permalink: /news/:year/:month/:day/:title/
 exclude:
   - EDITING.md

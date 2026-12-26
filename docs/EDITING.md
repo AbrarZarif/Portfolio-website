@@ -10,7 +10,7 @@ Open [the profile data](https://github.com/AbrarZarif/Portfolio-website/edit/mai
 
 Add another item under `publications:` in the profile data. Copy an existing publication item, preserve YAML indentation, and update its title, authors, venue, year, type, and DOI URL.
 
-## Publish a new milestone or research note
+## Publish a new news update or milestone
 
 Create a Markdown file in `docs/_posts/` named `YYYY-MM-DD-short-title.md`:
 
@@ -26,7 +26,9 @@ description: "One sentence about the update."
 Write your update in Markdown here.
 ```
 
-Commit the file. It will appear automatically in Notes and in the three latest updates on the homepage.
+If the exact event day is unknown, use a sorting date and add `date_label` (for example, `date_label: "August 2026"`) to display only the known event date.
+
+Commit the file. It will appear automatically in News and in the three latest updates on the homepage.
 
 ## Change photo
 
