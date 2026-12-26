@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "A Semester as a Lecturer at Daffodil International University"
+title: "Lecturer at Daffodil International University"
 date: 2026-01-10
 date_label: "May 2026"
 category: Teaching
