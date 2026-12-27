@@ -9,4 +9,4 @@ description: "Served as a Lecturer at the CSE department, Daffodil International
 
 Before beginning my PhD, I served as a Lecturer at Daffodil International University in Bangladesh.
 
-This marked a transition from being a student to taking on a teaching role, and gave me a short but rewarding professional experience. 
+This marked a transition from being a student to taking on a teaching role, and was a short but rewarding professional experience. 
