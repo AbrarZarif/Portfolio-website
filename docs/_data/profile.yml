@@ -22,6 +22,8 @@ research:
   - title: Wearable and emerging bioelectronics
     description: Exploring connected sensors, wearable electronics, and ingestible systems.
 
+  - title: Agentic AI & autonomous laboratories
+    description: Developing AI agentic workflows for robot-driven autonomous wet-lab experimentation.
 
 education:
   - degree: PhD in Engineering
