@@ -8,9 +8,10 @@ github: https://github.com/AbrarZarif
 researchgate: https://www.researchgate.net/profile/Abrar-Zarif
 tagline: Growing up, I liked both Tony Stark and Bruce Banner, so now I work at the intersection of engineering and health. 
 introduction: "I'm pursuing my Doctorate in Engineering at Indiana University Bloomington, USA. My interests span biomedical engineering, biosensing, signal processing, AI in healthcare, and intelligent systems"
+
 about:
   - "I was trained in Electrical and Electronic Engineering at the University of Dhaka, where I developed a foundation in signal processing, hardware and systems integration and all the other good stuff."
-  - "I am especially interested in how sensing systems and data analysis can help us measure, understand, and improve human health and wellbeing."
+  - "I am especially invested in how sensing systems and data analysis can help us measure, understand, and improve human health and wellbeing."
   
 research:
   - title: Nanopores and molecular diagnostics
