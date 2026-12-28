@@ -29,10 +29,22 @@ education:
   - degree: PhD in Engineering
     school: Indiana University Bloomington
     period: 2026-Current
+    photo: https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/IUSampleGates.JPG/960px-IUSampleGates.JPG
+    photo_alt: Sample Gates at Indiana University Bloomington
+    photo_source: https://commons.wikimedia.org/wiki/File:IUSampleGates.JPG
+    photo_credit: McAnt
+    photo_license: CC BY-SA 3.0
+    photo_license_url: https://creativecommons.org/licenses/by-sa/3.0/
     
   - degree: BSc in Electrical and Electronic Engineering
     school: University of Dhaka
     period: Graduated (2020-2025)
+    photo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Curzon_Hall%2C_University_of_Dhaka%2C_Dhaka.jpg/960px-Curzon_Hall%2C_University_of_Dhaka%2C_Dhaka.jpg
+    photo_alt: Curzon Hall at the University of Dhaka
+    photo_source: https://commons.wikimedia.org/wiki/File:Curzon_Hall,_University_of_Dhaka,_Dhaka.jpg
+    photo_credit: Tanvir Rahat
+    photo_license: CC BY-SA 4.0
+    photo_license_url: https://creativecommons.org/licenses/by-sa/4.0/
   
     
 Projects:
